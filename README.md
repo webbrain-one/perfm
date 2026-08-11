@@ -1,3 +1,5 @@
+
+
 # perfm [![Build Status](https://travis-ci.org/arthurkiller/perfm.svg?branch=master)](https://travis-ci.org/arthurkiller/perfm) [![Go Report Card](https://goreportcard.com/badge/github.com/arthurkiller/perfm)](https://goreportcard.com/report/github.com/arthurkiller/perfm)
 a golang performence testing platform
 
@@ -66,7 +68,7 @@ ___2 steps to start your benchmark!___
 1. implement you own `perfm.Job`
 2. call `perfm.Start(Job)`
 
-You can start with `Wizard.sh` creating your job templates.
+You can start with wizard.sh creating your job templates.
 
 basic http benchmark job by example
 ```go
